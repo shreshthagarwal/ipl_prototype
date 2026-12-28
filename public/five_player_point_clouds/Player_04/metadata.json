@@ -1,0 +1,10 @@
+{
+  "player_id": 4,
+  "particle_count": 50000,
+  "width": 1024,
+  "height": 576,
+  "depth_strength": 0.25,
+  "coordinates": "x-right, y-up, z-relative",
+  "position_format": "float32 XYZ",
+  "colour_format": "uint8 RGB"
+}
